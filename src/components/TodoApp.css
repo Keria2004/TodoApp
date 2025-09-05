@@ -1,0 +1,125 @@
+/* Reset cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container chính */
+.todo-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.todo-container h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input + button */
+.todo-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.todo-form input:focus {
+  border-color: #007bff;
+}
+
+.todo-form button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  transition: background 0.3s;
+}
+
+.todo-form button:hover {
+  background: #0056b3;
+}
+
+/* Bộ lọc */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.filters button {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #f8f9fa;
+  transition: background 0.3s, color 0.3s;
+}
+
+.filters button:hover {
+  background: #007bff;
+  color: white;
+}
+
+/* Danh sách */
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.todo-item:hover {
+  background: #f1f1f1;
+}
+
+.todo-name {
+  cursor: pointer;
+  flex: 1;
+  text-align: left;
+}
+
+.todo-done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Nút delete */
+.todo-item button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  color: #dc3545;
+  transition: transform 0.2s;
+}
+
+.todo-item button:hover {
+  transform: scale(1.2);
+}
